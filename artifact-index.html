@@ -1,0 +1,1014 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Muhammad Imran — SEO Specialist and WordPress Developer with 6+ years of experience. Technical, Local and Semantic SEO, WordPress, WooCommerce and Shopify development for clinics and e-commerce stores." />
+<link rel="icon" href="data:," />
+<title>Muhammad Imran — SEO Specialist & WordPress Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#081426; --navy-2:#0c1e38; --navy-3:#102845;
+    --ink:#0f2233; --muted:#4a6478; --muted-2:#6b8598;
+    --bg:#f3f5f7; --card:#ffffff; --line:#dbe7ee;
+    --yellow:#f2b41c; --yellow-2:#ffc93c; --yellow-soft:#fdf3d3;
+    --teal:#123a5c; --teal-dark:#123a5c; --teal-soft:#e8eef4;
+    --orange:#b07d0a;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(8,30,52,.08);
+    --shadow-lg:0 22px 50px rgba(8,30,52,.14);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Manrope",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:"Sora",sans-serif;line-height:1.08;margin:0}
+  a{color:inherit}
+  img{max-width:100%}
+  .wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+  button,[role="button"]{min-height:44px}
+  a.btn,a.chip-link{min-height:44px}
+
+  /* ---------- Header ---------- */
+  header.site{position:sticky;top:0;z-index:50;background:rgba(243,245,247,.94);backdrop-filter:blur(10px);border-bottom:1px solid rgba(15,34,51,.06)}
+  .nav-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0}
+  .brand{font-family:"Sora",sans-serif;font-weight:800;font-size:21px;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+  .brand span{color:#b07d0a}
+  nav.pill{display:flex;gap:2px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px;box-shadow:var(--shadow)}
+  nav.pill a{text-decoration:none;font-weight:700;font-size:13.5px;padding:9px 14px;border-radius:999px;color:var(--ink);white-space:nowrap}
+  nav.pill a.active{background:var(--yellow);color:#1a1400}
+  nav.pill a:hover{background:var(--yellow-soft)}
+  nav.pill a.active:hover{background:var(--yellow)}
+  .nav-actions{display:flex;align-items:center;gap:10px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:800;font-size:14px;border-radius:12px;padding:12px 20px;border:1px solid transparent;cursor:pointer;transition:transform .15s ease, box-shadow .15s ease}
+  .btn:active{transform:translateY(1px)}
+  .btn-yellow{background:var(--yellow);color:#1a1400;box-shadow:0 10px 24px rgba(246,184,30,.35)}
+  .btn-yellow:hover{background:var(--yellow-2)}
+  .btn-outline{border-color:rgba(255,255,255,.35);color:#fff;background:rgba(255,255,255,.04)}
+  .btn-outline:hover{border-color:rgba(255,255,255,.7)}
+  .btn-dark{background:var(--navy);color:#fff}
+  .menu-btn{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;font-size:20px;cursor:pointer;align-items:center;justify-content:center}
+  .mobile-nav{display:none;background:#fff;border-top:1px solid var(--line);padding:10px 20px 16px}
+  .mobile-nav.open{display:block}
+  .mobile-nav a{display:flex;align-items:center;min-height:44px;text-decoration:none;font-weight:700;border-bottom:1px solid #eef3f6}
+  .mobile-nav a:last-child{border-bottom:0}
+
+  /* ---------- Hero ---------- */
+  .hero{background:radial-gradient(900px 500px at 85% -10%,rgba(242,180,28,.16),transparent 60%),radial-gradient(700px 500px at -10% 110%,rgba(70,110,150,.25),transparent 60%),var(--navy);color:#eaf2f7;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:56px 56px;pointer-events:none}
+  .hero-inner{position:relative;padding:56px 0 0}
+  .hero-grid{display:grid;grid-template-columns:1.25fr .85fr;gap:44px;align-items:start}
+  .badge{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(52,211,153,.45);color:#a7f3d0;background:rgba(6,40,30,.5);font-size:12.5px;font-weight:700;padding:8px 14px;border-radius:999px}
+  .badge i{width:9px;height:9px;border-radius:50%;background:#34d399;display:inline-block;box-shadow:0 0 0 4px rgba(52,211,153,.2)}
+  .hero h1{font-size:clamp(44px,6.2vw,72px);font-weight:800;letter-spacing:-.03em;color:#fff;margin:20px 0 6px}
+  .hero h1 .gold{color:var(--yellow-2);display:block}
+  .hero .role{font-family:"Sora",sans-serif;font-size:clamp(19px,2.4vw,25px);font-weight:700;color:#fff}
+  .hero .role b{color:var(--yellow-2);font-weight:700}
+  .hero p.lead{color:#c3d5e2;font-size:16.5px;max-width:56ch;margin:16px 0 26px}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+  .social-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+  .chip-link{display:inline-flex;align-items:center;gap:8px;text-decoration:none;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:9px 16px;font-size:13.5px;font-weight:700;color:#eaf2f7;background:rgba(255,255,255,.03)}
+  .chip-link:hover{border-color:rgba(255,255,255,.55)}
+  .chip-link .ic{font-weight:800;color:var(--yellow-2)}
+  /* profile card (no photo supplied — monogram card instead) */
+  .profile-card{background:linear-gradient(160deg,var(--navy-3),var(--navy-2));border:1px solid rgba(255,255,255,.14);border-radius:24px;padding:28px;box-shadow:var(--shadow-lg)}
+  .avatar{width:92px;height:92px;border-radius:22px;background:linear-gradient(135deg,var(--yellow),#e08a00);display:flex;align-items:center;justify-content:center;font-family:"Sora",sans-serif;font-size:34px;font-weight:800;color:#1a1400;letter-spacing:-.02em}
+  .profile-card h3{color:#fff;font-size:22px;margin-top:18px}
+  .profile-card .prole{color:#9fc6da;font-weight:700;font-size:14px;margin-top:4px}
+  .profile-card ul{list-style:none;margin:18px 0 0;padding:16px 0 0;border-top:1px solid rgba(255,255,255,.12);display:grid;gap:10px;font-size:14px;color:#d7e6ef}
+  .profile-card li{display:flex;justify-content:space-between;gap:12px}
+  .profile-card li span:first-child{color:#8fb0c4}
+  .profile-card li span:last-child{font-weight:700;text-align:right}
+  .verified{display:inline-flex;align-items:center;gap:6px;background:rgba(52,211,153,.14);color:#6ee7b7;border:1px solid rgba(52,211,153,.35);font-size:12px;font-weight:800;padding:5px 10px;border-radius:999px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:44px;padding-bottom:38px;position:relative}
+  .stat{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);border-radius:16px;padding:18px 20px}
+  .stat b{font-family:"Sora",sans-serif;font-size:30px;color:var(--yellow-2);display:block;line-height:1}
+  .stat span{font-size:13px;color:#c3d5e2;font-weight:600;display:block;margin-top:7px}
+
+  /* ticker */
+  .ticker{background:#fff;border-bottom:1px solid var(--line);overflow:hidden;padding:13px 0}
+  .ticker-track{display:flex;gap:0;width:max-content;animation:tick 30s linear infinite}
+  .ticker span{font-family:"Sora",sans-serif;font-size:12.5px;font-weight:700;letter-spacing:.14em;color:#33536b;padding:0 22px;white-space:nowrap}
+  .ticker b{color:#b07d0a;font-weight:400}
+  @keyframes tick{to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion:reduce){.ticker-track{animation:none}html{scroll-behavior:auto}}
+
+  /* ---------- Sections ---------- */
+  section.block{padding:64px 0 8px}
+  .sec-head{max-width:760px;padding:0 0 4px}
+  .kicker{font-size:12px;font-weight:800;letter-spacing:.18em;color:#8a6408;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+  .kicker::before{content:"";width:26px;height:3px;border-radius:2px;background:var(--yellow);display:inline-block}
+  .sec-head h2{font-size:clamp(30px,4vw,42px);letter-spacing:-.02em;margin-top:10px}
+  .sec-head h2 em{font-style:normal;color:#8a6408}
+  .sec-head p{color:var(--muted);margin:10px 0 0;font-size:15.5px}
+  .divider{height:1px;background:var(--line);margin:52px 0 0}
+
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);position:relative}
+  .card:hover{border-color:#c3d2de}
+  .card h3{font-size:19px;letter-spacing:-.01em}
+  .card .org{color:#33536b;font-weight:800;font-size:14.5px;margin-top:3px}
+  .tags{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 4px}
+  .tag{background:#eef4f7;border:1px solid var(--line);color:#33536b;font-size:12px;font-weight:700;padding:5px 11px;border-radius:999px}
+  .tag.blue{background:var(--teal-soft);color:var(--teal-dark);border-color:#c8e4ec}
+  .card ul{margin:12px 0 0;padding-left:18px;color:var(--muted);font-size:14.5px;display:grid;gap:9px}
+  .mono-badge{display:inline-block;background:var(--navy);color:#fff;font-family:"Sora",sans-serif;font-weight:800;font-size:11px;padding:6px 10px;border-radius:8px;letter-spacing:.04em;vertical-align:middle;margin-left:8px}
+  .mono-badge.light{background:#fff;color:var(--navy);border:1px solid var(--line);box-shadow:var(--shadow)}
+
+  /* credentials */
+  .cred-ic{width:52px;height:52px;border-radius:14px;background:var(--navy);color:var(--yellow-2);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:14px}
+  .card .issuer{color:var(--muted);font-size:14px;margin-top:4px}
+  .card .cred-note{font-size:13.5px;color:var(--muted);margin-top:10px}
+
+  /* skills */
+  .skill-row{margin-top:16px}
+  .skill-row:first-of-type{margin-top:6px}
+  .skill-top{display:flex;justify-content:space-between;font-size:14px;font-weight:700}
+  .skill-top span:last-child{color:var(--muted-2)}
+  .bar{height:9px;background:#e4edf2;border-radius:99px;margin-top:7px;overflow:hidden}
+  .bar i{display:block;height:100%;width:0;border-radius:99px;background:var(--yellow);transition:width 1s ease}
+  .tool-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:10px;margin-top:14px}
+  .tool{background:#f4f8fa;border:1px solid var(--line);border-radius:12px;padding:12px;font-size:13px;font-weight:700;text-align:center;color:#2c4a5f}
+  .tool small{display:block;font-weight:600;color:var(--muted-2);font-size:11px;margin-top:2px}
+  .sub-h{font-family:"Sora",sans-serif;font-weight:700;font-size:16px;margin-top:22px}
+  .sub-h:first-child{margin-top:0}
+
+  /* projects */
+  .filters{display:flex;flex-wrap:wrap;gap:9px;margin-top:26px}
+  .filters button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 18px;font-family:"Manrope",sans-serif;font-weight:800;font-size:13.5px;cursor:pointer;color:var(--ink)}
+  .filters button.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .proj .cat{font-size:11.5px;font-weight:800;letter-spacing:.14em;color:#8a6408;text-transform:uppercase}
+  .proj h3{font-size:21px;margin-top:6px}
+  .proj .domain{color:#123a5c;font-weight:800;font-size:14px;text-decoration:none;display:inline-block;margin-top:2px}
+  .proj .domain:hover{text-decoration:underline}
+  .proj p.desc{color:var(--muted);font-size:14.5px;margin:10px 0 0}
+  .work-h{font-family:"Sora",sans-serif;font-size:12px;font-weight:700;letter-spacing:.12em;margin-top:18px}
+  .result{background:#f6f8fa;border:1px solid var(--line);border-radius:12px;padding:13px 16px;font-size:14px;color:var(--muted);margin-top:16px}
+  .result b{color:var(--ink)}
+   .total-box{border:1px solid var(--line);border-radius:16px;background:#fff;text-align:center;padding:30px 22px;margin-top:26px}
+  .total-box .big{font-family:"Sora",sans-serif;font-size:clamp(26px,3.4vw,36px);font-weight:800}
+  .total-box .big span{color:#8a6408}
+  .total-box p{color:var(--muted);max-width:56ch;margin:8px auto 0;font-size:15px}
+  .job-date{display:inline-block;background:var(--yellow-soft);border:1px solid #ecd27a;color:#7a5c06;font-size:12px;font-weight:800;padding:5px 11px;border-radius:999px;margin-top:10px}
+  .dir-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:10px;margin-top:14px}
+  .dir-item{background:#f4f8fa;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+  .dir-item a{font-weight:800;color:#123a5c;text-decoration:none;font-size:14px;word-break:break-word}
+  .dir-item a:hover{text-decoration:underline}
+  .dir-item span{display:block;font-size:12.5px;color:var(--muted);margin-top:3px;line-height:1.45}
+
+  /* services */
+  .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
+  .svc .num{position:absolute;top:18px;right:20px;color:#8a6408;font-family:"Sora",sans-serif;font-weight:700;font-size:13px}
+  .svc .ic{width:50px;height:50px;border-radius:13px;background:var(--yellow-soft);display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:14px}
+  .svc h3{font-size:16.5px}
+  .svc p{color:var(--muted);font-size:13.5px;margin:7px 0 0}
+  .svc ul{font-size:13.5px;gap:6px}
+
+  /* why me dark */
+  .dark-sec{background:radial-gradient(800px 420px at 90% -10%,rgba(242,180,28,.13),transparent 60%),var(--navy);color:#eaf2f7;margin-top:64px;padding:64px 0}
+  .dark-sec .sec-head{padding:0}
+  .dark-sec .sec-head h2{color:#fff}
+  .dark-sec .sec-head h2 em{color:var(--yellow-2)}
+  .dark-sec .sec-head p{color:#b9cfdd}
+  .dark-sec .kicker{color:var(--yellow-2)}
+  .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
+  .why{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);border-radius:16px;padding:22px}
+  .why b.num{font-family:"Sora",sans-serif;font-size:32px;color:var(--yellow-2);display:block}
+  .why h3{color:#fff;font-size:16px;margin-top:8px}
+  .why p{color:#b9cfdd;font-size:13.5px;margin:7px 0 0}
+
+  /* faq */
+  .faq-list{margin-top:26px;display:grid;gap:12px;max-width:860px}
+  .faq{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+  .faq button{width:100%;background:none;border:0;text-align:left;font-family:"Sora",sans-serif;font-weight:700;font-size:16px;padding:18px 22px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;color:var(--ink)}
+  .faq button .plus{font-size:22px;color:#8a6408;font-weight:400;transition:transform .2s}
+  .faq.open button .plus{transform:rotate(45deg)}
+  .faq .ans{display:none;padding:0 22px 20px;color:var(--muted);font-size:15px}
+  .faq.open .ans{display:block}
+
+  /* contact + footer */
+  .cta{background:var(--navy);border-radius:22px;color:#eaf2f7;padding:38px;margin-top:30px;position:relative;overflow:hidden}
+  .cta::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:52px 52px}
+  .cta>*{position:relative}
+  .cta h2{color:#fff;font-size:clamp(26px,3.6vw,38px);letter-spacing:-.02em}
+  .cta h2 em{font-style:normal;color:var(--yellow-2)}
+  .cta p{color:#b9cfdd;max-width:60ch}
+  .free-note{background:rgba(246,184,30,.1);border:1px solid rgba(246,184,30,.4);border-radius:12px;padding:14px 18px;font-size:14.5px;color:#ffe9a8;margin-top:20px;max-width:70ch}
+  .free-note b{color:var(--yellow-2)}
+  footer{padding:30px 0 44px;color:var(--muted);font-size:13.5px}
+  .foot-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+  .foot-row a{font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+  #toTop{position:fixed;right:18px;bottom:18px;width:48px;height:48px;border-radius:50%;border:0;background:var(--navy);color:var(--yellow-2);font-size:19px;cursor:pointer;box-shadow:var(--shadow-lg);display:none;z-index:60}
+  #toTop.show{display:block}
+
+  @media (max-width:1020px){
+    nav.pill{display:none}
+    .menu-btn{display:flex}
+    .nav-actions .btn{display:none}
+    .grid-4{grid-template-columns:repeat(2,1fr)}
+    .why-grid{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:760px){
+    html,body{overflow-x:hidden}
+    .hero-grid{grid-template-columns:1fr;gap:30px}
+    .hero-inner{padding-top:38px}
+    .hero h1{font-size:clamp(38px,11.5vw,52px);margin-top:16px}
+    .hero .role{font-size:19px;line-height:1.3}
+    .hero p.lead{font-size:15.5px;margin:14px 0 22px}
+    .badge{font-size:11.5px;padding:8px 12px;line-height:1.4;max-width:100%}
+    /* CTA buttons: first full width, other two share a row — no orphan wraps */
+    .hero-cta{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .hero-cta .btn{width:100%;padding:13px 10px;font-size:14px}
+    .hero-cta .btn:first-child{grid-column:1 / -1}
+    .cta .hero-cta{display:flex;flex-wrap:wrap}
+    .cta .hero-cta .btn{width:auto;padding:12px 20px}
+    .social-row{gap:8px}
+    .chip-link{font-size:13px;padding:9px 13px;max-width:100%;word-break:break-word}
+    .profile-card{padding:22px 20px}
+    .profile-card li{flex-wrap:wrap;row-gap:2px}
+    .avatar{width:76px;height:76px;font-size:28px;border-radius:18px}
+    .stats{grid-template-columns:repeat(2,1fr);gap:10px;margin-top:32px;padding-bottom:32px}
+    .stat{padding:15px 16px}
+    .stat b{font-size:26px}
+    .grid-3,.grid-2{grid-template-columns:1fr}
+    .wrap{width:calc(100% - 32px)}
+    section.block{padding-top:44px}
+    .sec-head{padding:20px 20px}
+    .sec-head h2{font-size:29px}
+    .card{padding:20px 18px}
+    .proj .cat{line-height:1.5}
+    .filters{gap:8px}
+    .filters button{flex:1 1 auto;padding:11px 12px;font-size:13px}
+    .tool-grid{grid-template-columns:repeat(2,1fr)}
+    .faq button{font-size:15px;padding:16px 18px}
+    .faq .ans{padding:0 18px 18px;font-size:14.5px}
+    .total-box{padding:24px 16px}
+    .cta{padding:28px 20px}
+    .free-note{font-size:13.5px}
+    .foot-row{flex-direction:column;align-items:flex-start;gap:6px}
+    #toTop{right:14px;bottom:14px}
+  }
+  @media (max-width:400px){
+    .grid-4{grid-template-columns:1fr}
+    .why-grid{grid-template-columns:1fr}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .hero h1{font-size:37px}
+    .brand{font-size:19px}
+  }
+  @media (max-width:480px){
+    .grid-4{grid-template-columns:1fr}
+    .why-grid{grid-template-columns:1fr}
+  }
+  @media (prefers-color-scheme:dark){
+    :root{--bg:#0a1524;--card:#101f33;--ink:#e6eff5;--muted:#a9c0d0;--muted-2:#87a2b5;--line:#22394f;--teal-soft:#123240;--yellow-soft:#2b2408}
+    header.site{background:rgba(10,21,36,.92)}
+    .mobile-nav,.filters button{background:#101f33;color:var(--ink)}
+    .tag{background:#16283d;color:#bcd2e0}
+    .bar{background:#22394f}
+    .tool{background:#14273c;color:#cfe2ee}
+    .dir-item{background:#14273c}.dir-item a{color:#9fc6da}
+    .faq{background:#101f33}
+    .faq button{color:var(--ink)}
+    .total-box{background:#101f33}
+    .result{color:var(--muted)}.result b{color:var(--ink)}
+    .sec-head h2 em{color:var(--yellow-2)}
+    .kicker{color:var(--yellow-2)}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-row">
+    <a class="brand" href="#home">Imran<span>.</span>SEO</a>
+    <nav class="pill" id="mainNav" aria-label="Main">
+      <a href="#home" class="active">Home</a>
+      <a href="#experience">Experience</a>
+      <a href="#credentials">Credentials</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#services">Services</a>
+      <a href="#why">Why Me</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-yellow" href="#contact">Let&rsquo;s Talk</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#home">Home</a><a href="#experience">Experience</a><a href="#credentials">Credentials</a>
+    <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#services">Services</a>
+    <a href="#why">Why Me</a><a href="#faq">FAQ</a><a href="#contact">Let&rsquo;s Talk</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero" id="home">
+  <div class="wrap hero-inner">
+    <div class="hero-grid">
+      <div>
+        <span class="badge"><i></i> SEO Specialist &amp; WordPress Developer — 6+ Years of Experience</span>
+        <h1>Muhammad <span class="gold">Imran</span></h1>
+        <div class="role">SEO Specialist — <b>WordPress Developer</b></div>
+        <p class="lead">I help clinics and e-commerce stores rank higher, load faster and sell more. From technical audits, keyword research and on-page fixes to complete WordPress, WooCommerce and Shopify builds, site speed and malware removal — complete, measurable work, executed end to end.</p>
+        <div class="hero-cta">
+          <a class="btn btn-yellow" href="#projects">View My Work</a>
+          <a class="btn btn-outline" href="#services">My Services</a>
+          <a class="btn btn-outline" href="#contact">Hire Me</a>
+        </div>
+        <div class="social-row">
+          <a class="chip-link" href="https://www.linkedin.com/in/imranch-seo-and-wordpress-expert/" target="_blank" rel="noopener"><span class="ic">in</span> LinkedIn</a>
+          <a class="chip-link" href="mailto:iamimranch1@gmail.com"><span class="ic">@</span> iamimranch1@gmail.com</a>
+          <a class="chip-link" href="tel:+923008861881"><span class="ic">&#9742;</span> +92 300 8861881</a>
+          <a class="chip-link" href="#contact"><span class="ic">&#9679;</span> iamimranch.github.io</a>
+          <span class="chip-link"><span class="ic">&#9873;</span> Lahore, Pakistan — working worldwide</span>
+        </div>
+      </div>
+      <aside class="profile-card" aria-label="Profile summary">
+        <div class="avatar" aria-hidden="true">MI</div>
+        <h3>Muhammad Imran</h3>
+        <div class="prole">SEO Specialist | WordPress Developer</div>
+        <ul>
+          <li><span>Experience</span><span>6+ years</span></li>
+          <li><span>Based in</span><span>Lahore, Pakistan</span></li>
+          <li><span>Clients in</span><span>UK · USA · Pakistan</span></li>
+          <li><span>Platforms</span><span>WordPress · Shopify</span></li>
+          <li><span>Upwork</span><span><span class="verified">&#10003; Identity Verified</span></span></li>
+          <li><span>Availability</span><span>Part-time, under 30 hrs/week</span></li>
+        </ul>
+      </aside>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>6+</b><span>Years of SEO &amp; development experience</span></div>
+      <div class="stat"><b>50+</b><span>Projects completed — builds, SEO &amp; audits</span></div>
+      <div class="stat"><b>8</b><span>Core services offered</span></div>
+      <div class="stat"><b>3</b><span>Countries served — UK, USA, Pakistan</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track" id="tickerTrack">
+    <span>TECHNICAL SEO <b>&#9670;</b></span><span>LOCAL SEO <b>&#9670;</b></span><span>WORDPRESS DEVELOPMENT <b>&#9670;</b></span><span>WOOCOMMERCE <b>&#9670;</b></span><span>SHOPIFY <b>&#9670;</b></span><span>ON-PAGE SEO <b>&#9670;</b></span><span>AEO &amp; GEO <b>&#9670;</b></span><span>SITE SPEED <b>&#9670;</b></span><span>MALWARE REMOVAL <b>&#9670;</b></span><span>SEO AUDITS <b>&#9670;</b></span>
+  </div>
+</div>
+
+<!-- EXPERIENCE -->
+<section class="block" id="experience">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Where I Have Worked</div>
+      <h2>Professional <em>experience</em></h2>
+      <p>My job history from my resume — SEO and web development roles from 2019 to today, for US medical practices, UK e-commerce stores and agency clients, alongside freelance work on Upwork.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <h3>Project Manager — SEO &amp; Web Development</h3>
+        <div class="org">MedICD</div>
+        <span class="job-date">Oct 2022 – Present</span>
+        <div class="tags"><span class="tag">AEO Strategy</span><span class="tag">E-commerce SEO</span><span class="tag">SEO Audits</span></div>
+        <ul>
+          <li>Led SEO and Answer Engine Optimization (AEO) strategy for multiple US-based medical practices, optimising content for voice search, People Also Ask boxes and AI-generated answers.</li>
+          <li>Developed and executed e-commerce SEO roadmaps — category page optimisation, structured data and internal linking — driving growth in organic appointment bookings.</li>
+          <li>Regular SEO audits with Screaming Frog, Ahrefs and SEMrush, resolving crawl errors, duplicate content and ranking cannibalisation.</li>
+          <li>Built brand authority signals — mentions, citations and reviews — so brand entities appear accurately across AI models, knowledge panels and generative search.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Web Developer &amp; SEO Expert</h3>
+        <div class="org">Ghani Medics</div>
+        <span class="job-date">Sep 2023 – Mar 2026</span>
+        <div class="tags"><span class="tag">Local SEO</span><span class="tag">GEO</span><span class="tag">Google Ads</span><span class="tag">WordPress</span></div>
+        <ul>
+          <li>Local SEO and AEO for healthcare clients — Google Business Profile optimisation, FAQ schema and featured snippet targeting for zero-click and AI-driven visibility.</li>
+          <li>Generative Engine Optimization (GEO): structured data, entity optimisation and AI-friendly content formatting to improve visibility in ChatGPT, Gemini and Perplexity answers.</li>
+          <li>Managed Google Ads PPC campaigns — ad copy, bidding strategy and conversion tracking — reducing cost per acquisition while increasing qualified leads.</li>
+          <li>Implemented SEO recommendations directly in WordPress — schema markup, meta tags and site structure — with no developer dependency.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>SEO Specialist</h3>
+        <div class="org">Intersales</div>
+        <span class="job-date">Jul 2020 – Aug 2022</span>
+        <div class="tags"><span class="tag">Keyword Strategy</span><span class="tag">Link Building</span><span class="tag">Reporting</span></div>
+        <ul>
+          <li>Built and executed keyword strategies targeting high-intent search terms, improving organic rankings across competitive niches.</li>
+          <li>White-hat link-building campaigns — guest posting, outreach and directory submissions — to increase domain authority.</li>
+          <li>Tracked and reported SEO KPIs — rankings, organic traffic, CTR and bounce rate — in Google Analytics and Search Console, refining strategy from the data.</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="grid-2">
+      <article class="card">
+        <h3>SEO Executive</h3>
+        <div class="org">IA Solutions</div>
+        <span class="job-date">Jan 2019 – Jun 2020</span>
+        <div class="tags"><span class="tag">Technical SEO</span><span class="tag">Content Strategy</span><span class="tag">On-Page SEO</span></div>
+        <ul>
+          <li>Technical SEO audits — fixing crawl errors, broken links, redirect chains and sitemap issues to improve site health and indexability.</li>
+          <li>Keyword-clustered content strategies aligned with search intent, driving sustained organic traffic growth across multiple industries.</li>
+          <li>Optimised meta titles, descriptions, headers and internal linking to maximise click-through rates from search results.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Master of Computer Science (MCS)</h3>
+        <div class="org">The Islamia University of Bahawalpur</div>
+        <span class="job-date">2020 – 2022</span>
+        <div class="tags"><span class="tag">Education</span><span class="tag">Web Development</span><span class="tag">Digital Marketing</span></div>
+        <ul>
+          <li>Relevant coursework: Computer Architecture and Web Development — HTML, CSS, JavaScript and Bootstrap.</li>
+          <li>Digital Marketing studied alongside the degree, the base for 6+ years of SEO work since.</li>
+          <li>Also working freelance on Upwork and with direct clients in the UK, USA and Pakistan throughout this period.</li>
+        </ul>
+      </article>
+    </div>
+    <div class="divider"></div>
+  </div>
+</section>
+
+<!-- CREDENTIALS -->
+<section class="block" id="credentials">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Credentials</div>
+      <h2>Verified <em>certifications</em></h2>
+      <p>Certifications and verification shown on my Upwork profile.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <div class="cred-ic" aria-hidden="true">&#128269;</div>
+        <h3>SEO Certification</h3>
+        <div class="issuer">iSkills — by Tanvir Nandla</div>
+        <p class="cred-note">Covers technical, on-page and off-page search engine optimisation, keyword research and ranking strategy.</p>
+      </article>
+      <article class="card">
+        <div class="cred-ic" aria-hidden="true">&#9998;</div>
+        <h3>Google Ads Certification</h3>
+        <div class="issuer">Udemy / Skillshare</div>
+        <p class="cred-note">PPC campaign setup, ad copy, bidding strategy and conversion tracking — the same skills used on client Google Ads work.</p>
+      </article>
+      <article class="card">
+        <div class="cred-ic" aria-hidden="true">&#128200;</div>
+        <h3>Digital Marketing &amp; Meta Ads</h3>
+        <div class="issuer">Google Garage · Meta Ads — Udemy (Umar Tazkir)</div>
+        <p class="cred-note">Digital marketing fundamentals from Google Garage, plus Meta Ads training for social media advertising campaigns.</p>
+      </article>
+    </div>
+    <div class="grid-2">
+      <article class="card">
+        <div class="cred-ic" aria-hidden="true">&#127891;</div>
+        <h3>Upwork Identity Verified</h3>
+        <div class="issuer">ID badge — Passed</div>
+        <p class="cred-note">Identity verified on Upwork. Profile title: WordPress Developer | SEO Expert | Site Security &amp; Malware Removal.</p>
+      </article>
+      <article class="card">
+        <div class="cred-ic" aria-hidden="true">&#127760;</div>
+        <h3>English — Fluent</h3>
+        <div class="issuer">Working language for UK &amp; US clients</div>
+        <p class="cred-note">All client content is written in British English for UK websites, and in clear, natural English for US healthcare and e-commerce clients.</p>
+      </article>
+    </div>
+    <div class="divider"></div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="block" id="skills">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Expertise</div>
+      <h2>Skills &amp; <em>tools</em></h2>
+      <p>SEO and development in one place — no hand-offs between an auditor, a writer and a developer.</p>
+    </div>
+    <div class="grid-2">
+      <article class="card">
+        <div class="sub-h">Core Skills</div>
+        <div class="skill-row"><div class="skill-top"><span>Technical SEO &amp; Website Auditing</span><span>95%</span></div><div class="bar"><i data-w="95"></i></div></div>
+        <div class="skill-row"><div class="skill-top"><span>WordPress &amp; Elementor Development</span><span>95%</span></div><div class="bar"><i data-w="95"></i></div></div>
+        <div class="skill-row"><div class="skill-top"><span>On-Page &amp; Semantic SEO</span><span>92%</span></div><div class="bar"><i data-w="92"></i></div></div>
+        <div class="skill-row"><div class="skill-top"><span>Local SEO &amp; Google Business Profile</span><span>92%</span></div><div class="bar"><i data-w="92"></i></div></div>
+        <div class="skill-row"><div class="skill-top"><span>Keyword Research &amp; Competitor Analysis</span><span>90%</span></div><div class="bar"><i data-w="90"></i></div></div>
+        <div class="skill-row"><div class="skill-top"><span>WooCommerce &amp; Shopify</span><span>90%</span></div><div class="bar"><i data-w="90"></i></div></div>
+        <div class="skill-row"><div class="skill-top"><span>Site Speed, Security &amp; Malware Removal</span><span>88%</span></div><div class="bar"><i data-w="88"></i></div></div>
+        <div class="skill-row"><div class="skill-top"><span>AEO &amp; GEO (AI Search)</span><span>85%</span></div><div class="bar"><i data-w="85"></i></div></div>
+      </article>
+      <article class="card">
+        <div class="sub-h">Tools I Use</div>
+        <div class="tool-grid">
+          <div class="tool">Google Search Console<small>Rankings &amp; indexing</small></div>
+          <div class="tool">Google Analytics<small>Traffic &amp; behaviour</small></div>
+          <div class="tool">Ahrefs<small>Keywords &amp; links</small></div>
+          <div class="tool">SEMrush<small>Audits &amp; research</small></div>
+          <div class="tool">PageSpeed Insights<small>Core Web Vitals</small></div>
+          <div class="tool">Google / Meta Ads<small>Paid campaigns</small></div>
+        </div>
+        <div class="sub-h">Platforms &amp; Technical</div>
+        <div class="tool-grid">
+          <div class="tool">WordPress<small>CMS &amp; custom themes</small></div>
+          <div class="tool">Elementor Pro<small>Page building</small></div>
+          <div class="tool">WooCommerce<small>E-commerce</small></div>
+          <div class="tool">Shopify<small>E-commerce</small></div>
+          <div class="tool">PHP &amp; MySQL<small>Custom development</small></div>
+          <div class="tool">HTML · CSS · JS<small>Front-end</small></div>
+          <div class="tool">ACF<small>Custom fields</small></div>
+          <div class="tool">Figma to WordPress<small>Design builds</small></div>
+          <div class="tool">Schema Markup<small>Structured data</small></div>
+          <div class="tool">Framer<small>Landing pages</small></div>
+        </div>
+      </article>
+    </div>
+    <div class="divider"></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="block" id="projects">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Case Studies</div>
+      <h2>Featured <em>projects</em></h2>
+      <p>50+ projects completed over 6+ years. Below are the detailed case studies, followed by the complete directory of every website named in my resume and work portfolio — healthcare, e-commerce, RV resorts and internet services.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button class="active" data-filter="all">All Projects</button>
+      <button data-filter="ecommerce">E-commerce</button>
+      <button data-filter="healthcare">Healthcare</button>
+      <button data-filter="seo">SEO &amp; Audits</button>
+    </div>
+    <div class="grid-2" id="projectGrid">
+      <article class="card proj" data-cat="ecommerce">
+        <div class="cat">E-commerce — Shopify Store</div>
+        <h3>TKTX Cream UK</h3>
+        <span class="mono-badge">TKTX</span>
+        <a class="domain" href="https://tktxcream.uk" target="_blank" rel="noopener">tktxcream.uk &#8599;</a>
+        <p class="desc">UK store selling TKTX tattoo numbing cream and spray — complete website development on Shopify.</p>
+        <div class="tags"><span class="tag blue">Shopify</span><span class="tag blue">Store Build</span><span class="tag blue">Product SEO</span></div>
+        <div class="work-h">WORK DONE</div>
+        <ul>
+          <li>Complete Shopify store development, start to finish.</li>
+          <li>Product catalogue set up with 9 products, collections and checkout.</li>
+          <li>Store structure and product pages prepared for search visibility.</li>
+        </ul>
+        <div class="result"><b>Result:</b> a complete, live Shopify store — designed, built and handed over as a finished e-commerce website.</div>
+      </article>
+      <article class="card proj" data-cat="ecommerce seo">
+        <div class="cat">E-commerce — WooCommerce</div>
+        <h3>TKTX Cream Direct</h3>
+        <span class="mono-badge">DIRECT</span>
+        <a class="domain" href="https://tktxcreamdirect.co.uk/" target="_blank" rel="noopener">tktxcreamdirect.co.uk &#8599;</a>
+        <p class="desc">UK store selling genuine TKTX numbing cream and spray, gold hologram-verified, for tattoo, piercing and beauty procedures.</p>
+        <div class="tags"><span class="tag blue">WordPress</span><span class="tag blue">WooCommerce</span><span class="tag blue">Product SEO</span></div>
+        <div class="work-h">WORK DONE</div>
+        <ul>
+          <li>Product pages rewritten in a new format with verified timings, application steps and storage sections.</li>
+          <li>Homepage SEO fixes — meta, quiz and content issues reviewed page by page.</li>
+          <li>Speed work tracked through PageSpeed retests, with hero image preload and priority fixes.</li>
+        </ul>
+        <div class="result"><b>Result:</b> product range moved to the new optimised format, with cleaner content and a faster, better-structured store.</div>
+      </article>
+      <article class="card proj" data-cat="healthcare seo">
+        <div class="cat">Healthcare — Concierge Medicine, New York</div>
+        <h3>LocalMD</h3>
+        <span class="mono-badge">LMD</span>
+        <a class="domain" href="https://localmd.nyc/" target="_blank" rel="noopener">localmd.nyc &#8599;</a>
+        <p class="desc">New York concierge healthcare website — a local business site where patients find and book care.</p>
+        <div class="tags"><span class="tag blue">Local SEO</span><span class="tag blue">Development</span><span class="tag blue">Malware Recovery</span></div>
+        <div class="work-h">WORK DONE</div>
+        <ul>
+          <li>SEO and WordPress development for the full website.</li>
+          <li>Malware removal and recovery, with the site secured after cleanup.</li>
+          <li>Local optimisation so nearby patients can find the practice on Google.</li>
+        </ul>
+        <div class="result"><b>Result:</b> a clean, secure and search-ready healthcare website — its design later became the model for the BigApple Medical Care homepage.</div>
+      </article>
+      <article class="card proj" data-cat="healthcare seo">
+        <div class="cat">Healthcare — Primary Care, Brooklyn NY</div>
+        <h3>BigApple Medical Care</h3>
+        <span class="mono-badge">BAMC</span>
+        <a class="domain" href="https://bigapplemedicalcare.com" target="_blank" rel="noopener">bigapplemedicalcare.com &#8599;</a>
+        <p class="desc">Primary care practice in Brooklyn, NY — SEO, development and a homepage rebuilt to an advanced Elementor standard.</p>
+        <div class="tags"><span class="tag blue">WordPress</span><span class="tag blue">Elementor</span><span class="tag blue">Local SEO</span></div>
+        <div class="work-h">WORK DONE</div>
+        <ul>
+          <li>SEO and development across the practice website.</li>
+          <li>Homepage rebuilt in Elementor — 10 sections with staggered animations, hover states and shape dividers.</li>
+          <li>Real practice photography placed in the hero, with services and patient information structured for local search.</li>
+        </ul>
+        <div class="result"><b>Result:</b> a modern, fast homepage design scored 95 out of 100 against the advanced Elementor quality standard.</div>
+      </article>
+      <article class="card proj" data-cat="ecommerce">
+        <div class="cat">E-commerce — Cosmetics Store</div>
+        <h3>Ever Clean Cosmetics</h3>
+        <span class="mono-badge">EC</span>
+        <a class="domain" href="https://evercleancosmetics.com" target="_blank" rel="noopener">evercleancosmetics.com &#8599;</a>
+        <p class="desc">Cosmetics store manufactured in Pakistan, selling online with PKR pricing on WordPress and WooCommerce.</p>
+        <div class="tags"><span class="tag blue">WordPress</span><span class="tag blue">WooCommerce</span><span class="tag blue">Store Build</span></div>
+        <div class="work-h">WORK DONE</div>
+        <ul>
+          <li>Complete website development for the cosmetics store.</li>
+          <li>WooCommerce catalogue, pricing and checkout set up for local customers.</li>
+          <li>Product and category structure prepared for growth.</li>
+        </ul>
+        <div class="result"><b>Result:</b> a complete, live WooCommerce store — built end to end and ready to take orders.</div>
+      </article>
+      <article class="card proj" data-cat="seo">
+        <div class="cat">Tattoo Studio — WordPress SEO, Liverpool</div>
+        <h3>Liverpool Tattoos</h3>
+        <span class="mono-badge">LT</span>
+        <a class="domain" href="https://liverpooltattoos.com" target="_blank" rel="noopener">liverpooltattoos.com &#8599;</a>
+        <p class="desc">Liverpool tattoo studio website — ongoing WordPress and SEO work, with page-by-page reviews and surgical fixes.</p>
+        <div class="tags"><span class="tag blue">WordPress</span><span class="tag blue">Page SEO</span><span class="tag blue">GSC Analysis</span></div>
+        <div class="work-h">WORK DONE</div>
+        <ul>
+          <li>Traffic analysis in Search Console and SEMrush — found the loss was impressions and CTR, not mainly rankings.</li>
+          <li>Detailed reviews of the neck tattoos, tattoo prices, Christian tattoos and walk-in pages, with paste-ready fixes.</li>
+          <li>Price page fixes applied live — contradictions, missing sections and schema gaps closed one by one.</li>
+        </ul>
+        <div class="result"><b>Result:</b> a clear, evidence-based fix list for every weak page — what is broken, why traffic fell, and exactly what to change.</div>
+      </article>
+
+      <article class="card proj" data-cat="healthcare seo">
+        <div class="cat">Healthcare — Medical Practice, Floral Park NY</div>
+        <h3>FirstPointMD<span class="mono-badge">FPMD</span></h3>
+        <a class="domain" href="https://firstpointmd.com/" target="_blank" rel="noopener">firstpointmd.com &#8599;</a>
+        <p class="desc">Medical practice website in Floral Park, New York — a local business site built to be found by nearby patients.</p>
+        <div class="tags"><span class="tag blue">WordPress</span><span class="tag blue">Local SEO</span><span class="tag blue">Development</span></div>
+        <div class="work-h">WORK DONE</div>
+        <ul>
+          <li>SEO and WordPress development for the full practice website.</li>
+          <li>Local optimisation for patients searching in and around Floral Park.</li>
+          <li>Service pages structured around real patient search intent.</li>
+        </ul>
+        <div class="result"><b>Result:</b> a complete, search-ready practice website, delivered alongside the LocalMD and BigApple healthcare work.</div>
+      </article>
+      <article class="card proj" data-cat="healthcare">
+        <div class="cat">Healthcare — Medical Billing, USA</div>
+        <h3>MedicD &amp; SolvedMedCare<span class="mono-badge">BILLING</span></h3>
+        <p class="desc">Two US medical billing company websites, both built in WordPress with Elementor.</p>
+        <div class="tags"><span class="tag blue">WordPress</span><span class="tag blue">Elementor</span><span class="tag blue">Web Build</span></div>
+        <div class="work-h">WORK DONE</div>
+        <ul>
+          <li>Complete WordPress and Elementor builds for both billing companies.</li>
+          <li>Service pages laid out so US healthcare providers can see the offer at a glance.</li>
+          <li>Clean, professional presentation matched to the US healthcare market.</li>
+        </ul>
+        <div class="result"><b>Result:</b> two finished business websites for US medical billing clients, built end to end.</div>
+      </article>
+      <article class="card proj" data-cat="ecommerce seo">
+        <div class="cat">E-commerce — SEO, UK Store</div>
+        <h3>TKTX Tattoos UK<span class="mono-badge">UK</span></h3>
+        <a class="domain" href="https://tktxtattoosuk.co.uk/" target="_blank" rel="noopener">tktxtattoosuk.co.uk &#8599;</a>
+        <p class="desc">UK TKTX e-commerce store — ongoing SEO work tracked directly in Google Search Console.</p>
+        <div class="tags"><span class="tag blue">SEO</span><span class="tag blue">GSC Analysis</span><span class="tag blue">E-commerce</span></div>
+        <div class="work-h">WORK DONE</div>
+        <ul>
+          <li>SEO for the store, monitored through Search Console performance data.</li>
+          <li>Indexing and visibility issues reviewed and worked through.</li>
+          <li>Content and claims on the homepage checked for accuracy.</li>
+        </ul>
+        <div class="result"><b>Result:</b> 449 clicks and 9,280 impressions recorded in Search Console across the last two months checked.</div>
+      </article>
+      <article class="card proj" data-cat="seo">
+        <div class="cat">Web — Speed Optimisation &amp; Rebrand</div>
+        <h3>Fiber Internet Quotes<span class="mono-badge">SPEED</span></h3>
+        <p class="desc">US internet deals website rebranded in Elementor, with a dedicated speed optimisation job.</p>
+        <div class="tags"><span class="tag blue">Elementor</span><span class="tag blue">Site Speed</span><span class="tag blue">Rebrand</span></div>
+        <div class="work-h">WORK DONE</div>
+        <ul>
+          <li>Fixed-price speed job, approved and closed by the client with the work accepted as delivered.</li>
+          <li>Branding cleaned up across the live site and re-verified after publishing.</li>
+          <li>Site-wide phone number and content updates applied and checked live.</li>
+        </ul>
+        <div class="result"><b>Result:</b> PageSpeed scores of 99 on desktop and 73 on mobile after optimisation.</div>
+      </article>
+      <article class="card proj" data-cat="seo">
+        <div class="cat">SEO Audits — US Motorcycle Retail</div>
+        <h3>Renegade Classics &amp; Daniel Smart MFG<span class="mono-badge">AUDIT</span></h3>
+        <p class="desc">Full SEO audits for two US motorcycle-gear retailers — one retail, one retail and wholesale.</p>
+        <div class="tags"><span class="tag blue">SEO Audit</span><span class="tag blue">SEMrush</span><span class="tag blue">Reporting</span></div>
+        <div class="work-h">WORK DONE</div>
+        <ul>
+          <li>Audit data drawn from Google Search Console and SEMrush, with manual live-site review.</li>
+          <li>PageSpeed Insights performance checks for Renegade Classics.</li>
+          <li>Reports delivered with findings ordered by priority, ready for the clients to act on.</li>
+        </ul>
+        <div class="result"><b>Result:</b> two complete, client-ready audit reports covering technical, content and performance issues.</div>
+      </article>
+      <article class="card proj" data-cat="ecommerce">
+        <div class="cat">Web Build — Internet Services, USA</div>
+        <h3>Connectify Internet Deals<span class="mono-badge">9 PAGES</span></h3>
+        <a class="domain" href="https://connectifyinternetdeals.com" target="_blank" rel="noopener">connectifyinternetdeals.com &#8599;</a>
+        <p class="desc">A brand-new coded website for a US internet deals service — not a template job.</p>
+        <div class="tags"><span class="tag blue">Web Build</span><span class="tag blue">Clean URLs</span><span class="tag blue">HTTPS</span></div>
+        <div class="work-h">WORK DONE</div>
+        <ul>
+          <li>Nine pages built and launched, covering internet, TV and phone offers.</li>
+          <li>Clean URLs, HTTPS and SSL set up and verified live.</li>
+          <li>Contact form tested end to end, with the business phone number shown site-wide.</li>
+        </ul>
+        <div class="result"><b>Result:</b> a complete, live business website, built and launched from scratch.</div>
+      </article>
+      <article class="card proj" data-cat="healthcare seo">
+        <div class="cat">Healthcare — Psychiatry Practice, USA</div>
+        <h3>Cordial Psychiatry<span class="mono-badge">ADS</span></h3>
+        <a class="domain" href="https://cordialpsychiatry.com/" target="_blank" rel="noopener">cordialpsychiatry.com &#8599;</a>
+        <p class="desc">Psychiatry practice website — development, SEO and Google Ads, all handled together.</p>
+        <div class="tags"><span class="tag blue">Development</span><span class="tag blue">SEO</span><span class="tag blue">Google Ads</span></div>
+        <div class="work-h">WORK DONE</div>
+        <ul>
+          <li>Website development for the psychiatry practice.</li>
+          <li>SEO so patients searching for mental health care can find the practice on Google.</li>
+          <li>Google Ads campaigns run alongside the organic work.</li>
+        </ul>
+        <div class="result"><b>Result:</b> a complete practice website with search visibility and paid campaigns working together, as listed in my work portfolio.</div>
+      </article>
+      <article class="card proj" data-cat="healthcare">
+        <div class="cat">Healthcare — Medical Practice, USA</div>
+        <h3>Torres Medical<span class="mono-badge">TM</span></h3>
+        <a class="domain" href="https://torres-medical.com" target="_blank" rel="noopener">torres-medical.com &#8599;</a>
+        <p class="desc">Medical practice website built in WordPress and Elementor, from design concept to a fully responsive live site.</p>
+        <div class="tags"><span class="tag blue">WordPress</span><span class="tag blue">Elementor</span><span class="tag blue">SEO-Ready</span></div>
+        <div class="work-h">WORK DONE</div>
+        <ul>
+          <li>Custom WordPress and Elementor website for the practice.</li>
+          <li>Design concepts translated into fully responsive, SEO-ready pages.</li>
+          <li>Layout tailored to the practice brand, not an off-the-shelf template.</li>
+        </ul>
+        <div class="result"><b>Result:</b> a finished, responsive medical website, built and listed among my selected web projects.</div>
+      </article>
+      <article class="card proj" data-cat="healthcare">
+        <div class="cat">Healthcare — MedSpa, USA</div>
+        <h3>Sincerely Skin MedSpa<span class="mono-badge">MEDSPA</span></h3>
+        <a class="domain" href="https://sincerelyskinmedspa.com" target="_blank" rel="noopener">sincerelyskinmedspa.com &#8599;</a>
+        <p class="desc">MedSpa website built in WordPress and Elementor, with SEO delivered for the practice as well.</p>
+        <div class="tags"><span class="tag blue">WordPress</span><span class="tag blue">Elementor</span><span class="tag blue">SEO</span></div>
+        <div class="work-h">WORK DONE</div>
+        <ul>
+          <li>Custom WordPress and Elementor build for the medspa.</li>
+          <li>Fully responsive, SEO-ready pages with a layout tailored to the brand.</li>
+          <li>SEO and digital marketing delivered for the practice.</li>
+        </ul>
+        <div class="result"><b>Result:</b> a complete medspa website, designed, built and optimised for search.</div>
+      </article>
+      <article class="card proj" data-cat="healthcare seo">
+        <div class="cat">Healthcare — Framer Website</div>
+        <h3>Raymond Lau FMPC<span class="mono-badge">FRAMER</span></h3>
+        <a class="domain" href="https://raymondlaufmpc.com/" target="_blank" rel="noopener">raymondlaufmpc.com &#8599;</a>
+        <p class="desc">Medical practice website built on Framer — a modern, fully responsive design outside the WordPress stack, with SEO.</p>
+        <div class="tags"><span class="tag blue">Framer</span><span class="tag blue">Development</span><span class="tag blue">SEO</span></div>
+        <div class="work-h">WORK DONE</div>
+        <ul>
+          <li>Complete website built on Framer, start to finish.</li>
+          <li>Modern, fully responsive design on every screen size.</li>
+          <li>SEO set up alongside the build.</li>
+        </ul>
+        <div class="result"><b>Result:</b> a finished Framer website for the practice, as listed in both my resume and work portfolio.</div>
+      </article>
+      <article class="card proj" data-cat="seo">
+        <div class="cat">Hospitality — RV Resort, USA</div>
+        <h3>Sheldon Lake RV<span class="mono-badge">RV</span></h3>
+        <a class="domain" href="https://sheldonlakerv.com/" target="_blank" rel="noopener">sheldonlakerv.com &#8599;</a>
+        <p class="desc">RV resort website — development and SEO for a US hospitality business.</p>
+        <div class="tags"><span class="tag blue">Development</span><span class="tag blue">SEO</span><span class="tag blue">Hospitality</span></div>
+        <div class="work-h">WORK DONE</div>
+        <ul>
+          <li>Website development for the RV resort.</li>
+          <li>SEO so travellers searching for RV stays can find the resort on Google.</li>
+          <li>Listed in my work portfolio under development and SEO clients.</li>
+        </ul>
+        <div class="result"><b>Result:</b> a complete resort website with search visibility, delivered for the hospitality client.</div>
+      </article>
+      <article class="card proj" data-cat="seo">
+        <div class="cat">Hospitality — RV Resort, USA</div>
+        <h3>Willis RV Resort<span class="mono-badge">RV</span></h3>
+        <a class="domain" href="https://willisrvresort.com/" target="_blank" rel="noopener">willisrvresort.com &#8599;</a>
+        <p class="desc">RV resort website — development and SEO, the second resort project in my portfolio.</p>
+        <div class="tags"><span class="tag blue">Development</span><span class="tag blue">SEO</span><span class="tag blue">Hospitality</span></div>
+        <div class="work-h">WORK DONE</div>
+        <ul>
+          <li>Website development for the RV resort.</li>
+          <li>SEO for resort and local stay searches.</li>
+          <li>Listed in both my work portfolio and my resume's notable SEO projects.</li>
+        </ul>
+        <div class="result"><b>Result:</b> a finished resort website, built and optimised for search.</div>
+      </article>
+      <article class="card proj" data-cat="seo">
+        <div class="cat">Web — Internet Deals Websites, USA</div>
+        <h3>TV &amp; Internet Deals Sites<span class="mono-badge">4 SITES</span></h3>
+        <p class="desc">TVInternetHub plus three comparison and deals websites for MSC Solutions LLC — built and maintained together.</p>
+        <div class="tags"><span class="tag blue">WordPress</span><span class="tag blue">Maintenance</span><span class="tag blue">Malware Fix</span></div>
+        <div class="work-h">WORK DONE</div>
+        <ul>
+          <li>Built and maintain the deals sites: <a class="domain" href="https://internetcabledeal.com" target="_blank" rel="noopener">internetcabledeal.com</a>, <a class="domain" href="https://internetcableplan.com" target="_blank" rel="noopener">internetcableplan.com</a> and <a class="domain" href="https://phoneinternetdeal.com" target="_blank" rel="noopener">phoneinternetdeal.com</a>, plus TVInternetHub.</li>
+          <li>Resolved front-end UI bugs and mobile responsiveness issues across the sites.</li>
+          <li>Cleaned a WordPress-level malware infection on the sites.</li>
+        </ul>
+        <div class="result"><b>Result:</b> four working deals websites, maintained, responsive and malware-free.</div>
+      </article>
+      <article class="card proj" data-cat="seo">
+        <div class="cat">Web — ISP Aggregator Websites</div>
+        <h3>Virtual Networking &amp; Marketing Solutions<span class="mono-badge">ISP</span></h3>
+        <a class="domain" href="https://virtualnetworkingsolutions.tech" target="_blank" rel="noopener">virtualnetworkingsolutions.tech &#8599;</a>
+        <p class="desc">ISP aggregator websites built end to end — design system, colour palette and full site copy included.</p>
+        <div class="tags"><span class="tag blue">Web Build</span><span class="tag blue">Design System</span><span class="tag blue">Copywriting</span></div>
+        <div class="work-h">WORK DONE</div>
+        <ul>
+          <li>Built the ISP aggregator website end to end on <a class="domain" href="https://virtualnetworkingsolutions.tech" target="_blank" rel="noopener">virtualnetworkingsolutions.tech</a> and <a class="domain" href="https://virtualmarketingsolutions.tech" target="_blank" rel="noopener">virtualmarketingsolutions.tech</a>.</li>
+          <li>Created the custom design system and colour palette for the sites.</li>
+          <li>Wrote the full site copy as part of the build.</li>
+        </ul>
+        <div class="result"><b>Result:</b> two complete aggregator websites, designed, written and built from scratch.</div>
+      </article>
+    </div>
+    <div class="total-box">
+      <div class="big"><span>50+</span> Projects Completed</div>
+      <p>50+ projects delivered across 6+ years of SEO and development work. The 20 detailed case studies above are the featured ones — every website named in my resume and work portfolio is listed in the complete directory below.</p>
+    </div>
+
+    <div class="sub-h" style="margin-top:34px">All Websites — Complete Directory from My Resume &amp; Portfolio</div>
+    <p style="color:var(--muted);font-size:15px;margin:8px 0 0">Har website jo meri resume aur work portfolio mein likhi hai — every single one, with its live link and the work done on it.</p>
+
+    <div class="sub-h">Healthcare &amp; Medical</div>
+    <div class="dir-grid">
+      <div class="dir-item"><a href="https://bigapplemedicalcare.com/" target="_blank" rel="noopener">bigapplemedicalcare.com</a><span>BigApple Medical Care — Development &amp; SEO</span></div>
+      <div class="dir-item"><a href="https://firstpointmd.com/" target="_blank" rel="noopener">firstpointmd.com</a><span>FirstPointMD — Development &amp; SEO</span></div>
+      <div class="dir-item"><a href="https://localmd.nyc/" target="_blank" rel="noopener">localmd.nyc</a><span>LocalMD — Development, SEO &amp; malware recovery</span></div>
+      <div class="dir-item"><a href="https://cordialpsychiatry.com/" target="_blank" rel="noopener">cordialpsychiatry.com</a><span>Cordial Psychiatry — Development, SEO &amp; Google Ads</span></div>
+      <div class="dir-item"><a href="https://torres-medical.com" target="_blank" rel="noopener">torres-medical.com</a><span>Torres Medical — WordPress / Elementor build</span></div>
+      <div class="dir-item"><a href="https://sincerelyskinmedspa.com" target="_blank" rel="noopener">sincerelyskinmedspa.com</a><span>Sincerely Skin MedSpa — Build &amp; SEO</span></div>
+      <div class="dir-item"><a href="https://raymondlaufmpc.com/" target="_blank" rel="noopener">raymondlaufmpc.com</a><span>Raymond Lau FMPC — Framer development &amp; SEO</span></div>
+      <div class="dir-item"><a href="https://medicd.com" target="_blank" rel="noopener">medicd.com</a><span>MedicD — WordPress / Elementor build &amp; SEO</span></div>
+      <div class="dir-item"><a href="https://solvedmedcare.com" target="_blank" rel="noopener">solvedmedcare.com</a><span>SolvedMedCare — WordPress / Elementor build</span></div>
+    </div>
+
+    <div class="sub-h">E-commerce &amp; Retail</div>
+    <div class="dir-grid">
+      <div class="dir-item"><a href="https://tktxcream.uk" target="_blank" rel="noopener">tktxcream.uk</a><span>TKTX Cream UK — Complete Shopify store, 9 products</span></div>
+      <div class="dir-item"><a href="https://tktxcreamdirect.co.uk/" target="_blank" rel="noopener">tktxcreamdirect.co.uk</a><span>TKTX Cream Direct — WooCommerce product SEO</span></div>
+      <div class="dir-item"><a href="https://tktxtattoosuk.co.uk/" target="_blank" rel="noopener">tktxtattoosuk.co.uk</a><span>TKTX Tattoos UK — SEO</span></div>
+      <div class="dir-item"><a href="https://evercleancosmetics.com/" target="_blank" rel="noopener">evercleancosmetics.com</a><span>Ever Clean Cosmetics — Development, SEO &amp; social media ads</span></div>
+      <div class="dir-item"><a href="https://liverpooltattoos.com" target="_blank" rel="noopener">liverpooltattoos.com</a><span>Liverpool Tattoos — WordPress SEO</span></div>
+      <div class="dir-item"><a href="https://notearsnumbing.com" target="_blank" rel="noopener">notearsnumbing.com</a><span>No Tears Numbing — SEO &amp; blog work</span></div>
+    </div>
+
+    <div class="sub-h">RV Resorts &amp; Hospitality</div>
+    <div class="dir-grid">
+      <div class="dir-item"><a href="https://sheldonlakerv.com/" target="_blank" rel="noopener">sheldonlakerv.com</a><span>Sheldon Lake RV — Development &amp; SEO</span></div>
+      <div class="dir-item"><a href="https://willisrvresort.com/" target="_blank" rel="noopener">willisrvresort.com</a><span>Willis RV Resort — Development &amp; SEO</span></div>
+      <div class="dir-item"><a href="https://sheldonrvresort.com" target="_blank" rel="noopener">sheldonrvresort.com</a><span>Sheldon RV Resort — SEO project listed in my resume</span></div>
+    </div>
+
+    <div class="sub-h">Internet, Deals &amp; Services</div>
+    <div class="dir-grid">
+      <div class="dir-item"><a href="https://connectifyinternetdeals.com" target="_blank" rel="noopener">connectifyinternetdeals.com</a><span>Connectify Internet Deals — Complete 9-page build</span></div>
+      <div class="dir-item"><a href="https://internetcabledeal.com" target="_blank" rel="noopener">internetcabledeal.com</a><span>Internet Cable Deal — Build &amp; maintenance (MSC Solutions LLC)</span></div>
+      <div class="dir-item"><a href="https://internetcableplan.com" target="_blank" rel="noopener">internetcableplan.com</a><span>Internet Cable Plan — Build &amp; maintenance</span></div>
+      <div class="dir-item"><a href="https://phoneinternetdeal.com" target="_blank" rel="noopener">phoneinternetdeal.com</a><span>Phone Internet Deal — Build &amp; maintenance</span></div>
+      <div class="dir-item"><a href="https://virtualnetworkingsolutions.tech" target="_blank" rel="noopener">virtualnetworkingsolutions.tech</a><span>Virtual Networking Solutions — ISP aggregator build</span></div>
+      <div class="dir-item"><a href="https://virtualmarketingsolutions.tech" target="_blank" rel="noopener">virtualmarketingsolutions.tech</a><span>Virtual Marketing Solutions — ISP aggregator build</span></div>
+      <div class="dir-item"><span style="font-weight:800;color:#123a5c;font-size:14px">TVInternetHub</span><span>Comparison / deals website for MSC Solutions LLC — built &amp; maintained</span></div>
+      <div class="dir-item"><span style="font-weight:800;color:#123a5c;font-size:14px">Fiber Internet Quotes</span><span>Speed optimisation — PageSpeed 99 desktop / 73 mobile</span></div>
+      <div class="dir-item"><span style="font-weight:800;color:#123a5c;font-size:14px">Renegade Classics &amp; Daniel Smart MFG</span><span>Full SEO audits for two US motorcycle-gear retailers</span></div>
+    </div>
+    <div class="divider"></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="block" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">What I Do</div>
+      <h2>Complete SEO &amp; <em>web services</em></h2>
+      <p>Every service a growing website needs to win on Google — and to actually convert the visitors it gets.</p>
+    </div>
+    <div class="grid-4">
+      <article class="card svc"><span class="num">01</span><div class="ic" aria-hidden="true">&#9776;</div><h3>Technical SEO</h3><p>A site Google can crawl, index and rank without friction.</p><ul><li>Crawl errors &amp; indexation fixes</li><li>Core Web Vitals &amp; site speed</li><li>Schema &amp; site structure</li></ul></article>
+      <article class="card svc"><span class="num">02</span><div class="ic" aria-hidden="true">&#128269;</div><h3>On-Page &amp; Semantic SEO</h3><p>Every page optimised around real search intent.</p><ul><li>Title, meta &amp; heading structure</li><li>Keyword mapping per page</li><li>Internal linking plans</li></ul></article>
+      <article class="card svc"><span class="num">03</span><div class="ic" aria-hidden="true">&#128205;</div><h3>Local SEO</h3><p>Be the business Google Maps recommends.</p><ul><li>Google Business Profile optimisation</li><li>Local citations &amp; reviews strategy</li><li>&ldquo;Near me&rdquo; visibility</li></ul></article>
+      <article class="card svc"><span class="num">04</span><div class="ic" aria-hidden="true">&lt;/&gt;</div><h3>WordPress Development</h3><p>Fast, clean websites built to be found.</p><ul><li>Elementor &amp; Elementor Pro builds</li><li>Figma to WordPress</li><li>PHP, ACF &amp; custom features</li></ul></article>
+      <article class="card svc"><span class="num">05</span><div class="ic" aria-hidden="true">&#128722;</div><h3>WooCommerce &amp; Shopify</h3><p>Stores that load fast and sell.</p><ul><li>Complete store builds</li><li>Product page SEO</li><li>Checkout &amp; catalogue setup</li></ul></article>
+      <article class="card svc"><span class="num">06</span><div class="ic" aria-hidden="true">&#128737;</div><h3>Speed &amp; Security</h3><p>A hacked or slow site loses rankings and sales.</p><ul><li>Malware removal &amp; recovery</li><li>Security hardening</li><li>Performance optimisation</li></ul></article>
+      <article class="card svc"><span class="num">07</span><div class="ic" aria-hidden="true">&#10024;</div><h3>AEO &amp; GEO — AI Search</h3><p>Visibility beyond Google — inside AI answers.</p><ul><li>Answer Engine Optimisation</li><li>AI Overviews &amp; ChatGPT visibility</li><li>FAQ &amp; structured content</li></ul></article>
+      <article class="card svc"><span class="num">08</span><div class="ic" aria-hidden="true">&#128202;</div><h3>SEO Audit &amp; Reporting</h3><p>Clear findings, clear priorities, clear progress.</p><ul><li>Full website SEO audits</li><li>GSC &amp; SEMrush analysis</li><li>Prioritised action plans</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<!-- WHY ME -->
+<div class="dark-sec" id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Track Record</div>
+      <h2>One hire. SEO and developer <em>in one.</em></h2>
+      <p>Most teams split this work between an auditor, a content writer, a link builder and a developer. I deliver all of it — end to end, with one person accountable for the result.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why"><b class="num">6+</b><h3>Years of Experience</h3><p>SEO and WordPress development combined — strategy and implementation from the same person.</p></div>
+      <div class="why"><b class="num">50+</b><h3>Projects Delivered</h3><p>E-commerce stores, clinic websites, RV resorts, tattoo studios and full SEO audits across the UK and USA — every named website is listed in the directory above.</p></div>
+      <div class="why"><b class="num">8</b><h3>Services, One Specialist</h3><p>Technical, local, on-page and AI search SEO, plus WordPress, WooCommerce and Shopify development.</p></div>
+      <div class="why"><b class="num">2</b><h3>Platforms Mastered</h3><p>WordPress with WooCommerce, and Shopify — complete stores built on both, not just themes installed.</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- FAQ -->
+<section class="block" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Questions</div>
+      <h2>Frequently asked <em>questions</em></h2>
+      <p>Straight answers before we start working together.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq"><button aria-expanded="false">What services do you offer?<span class="plus">+</span></button><div class="ans">Technical, local, on-page and semantic SEO, AEO and GEO for AI search, keyword research, full SEO audits, and WordPress, WooCommerce and Shopify development — including site speed work and malware removal.</div></div>
+      <div class="faq"><button aria-expanded="false">Do you build complete websites or only do SEO?<span class="plus">+</span></button><div class="ans">Both. I have built complete stores and websites end to end — tktxcream.uk on Shopify, Ever Clean Cosmetics on WooCommerce, and WordPress sites for medical practices — and I also take on SEO-only work for existing websites.</div></div>
+      <div class="faq"><button aria-expanded="false">Which clients do you work best with?<span class="plus">+</span></button><div class="ans">Clinics and local medical practices, and e-commerce stores. Most of my recent work is for UK e-commerce brands and US healthcare practices, all handled remotely from Lahore.</div></div>
+      <div class="faq"><button aria-expanded="false">Is a portfolio website like this one free?<span class="plus">+</span></button><div class="ans">Yes. This portfolio is designed to be hosted free on GitHub Pages at iamimranch.github.io — hosting and the github.io address cost nothing. Only a custom domain such as muhammadimran.com would be paid, and that is optional.</div></div>
+      <div class="faq"><button aria-expanded="false">How do we start working together?<span class="plus">+</span></button><div class="ans">Message me on LinkedIn or through Upwork with your website address and what you want to improve. I will review the site first and reply with what I would fix, in what order, before any commitment.</div></div>
+    </div>
+
+    <div class="cta" id="contact">
+      <div class="kicker" style="color:var(--yellow-2)">Let&rsquo;s Work Together</div>
+      <h2>Your website can rank higher <em>and sell more.</em></h2>
+      <p>Tell me about your site — a store that needs building, rankings that slipped, or a clinic that needs more local patients. I reply with honest next steps, not a sales script.</p>
+      <div class="hero-cta" style="margin-top:20px">
+        <a class="btn btn-yellow" href="https://www.linkedin.com/in/imranch-seo-and-wordpress-expert/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+        <a class="btn btn-outline" href="mailto:iamimranch1@gmail.com">iamimranch1@gmail.com</a>
+        <a class="btn btn-outline" href="tel:+923008861881">+92 300 8861881</a>
+        <a class="btn btn-outline" href="#projects">See My Projects First</a>
+      </div>
+      <div class="free-note"><b>Good to know:</b> this portfolio lives at <b>iamimranch.github.io</b> — a free GitHub Pages address. No paid hosting, no WordPress bill, nothing monthly.</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-row">
+    <span>&copy; 2026 Muhammad Imran — SEO Specialist &amp; WordPress Developer, Lahore, Pakistan.</span>
+    <span><a href="https://www.linkedin.com/in/imranch-seo-and-wordpress-expert/" target="_blank" rel="noopener">LinkedIn</a> &nbsp;·&nbsp; iamimranch.github.io</span>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="Back to top">&#8593;</button>
+
+<script>
+(function(){
+  // duplicate ticker content for a seamless loop
+  var t=document.getElementById('tickerTrack'); t.innerHTML+=t.innerHTML;
+
+  // mobile menu
+  var mb=document.getElementById('menuBtn'), mn=document.getElementById('mobileNav');
+  mb.addEventListener('click',function(){var open=mn.classList.toggle('open');mb.setAttribute('aria-expanded',open);});
+  mn.addEventListener('click',function(e){if(e.target.tagName==='A'){mn.classList.remove('open');mb.setAttribute('aria-expanded','false');}});
+
+  // scrollspy
+  var links=document.querySelectorAll('#mainNav a');
+  var secs=['home','experience','credentials','skills','projects','services','why','faq'].map(function(id){return document.getElementById(id);});
+  function spy(){
+    var y=window.scrollY+140, cur=0;
+    secs.forEach(function(s,i){if(s && s.getBoundingClientRect().top+window.scrollY<=y) cur=i;});
+    links.forEach(function(a,i){a.classList.toggle('active',i===cur);});
+  }
+  window.addEventListener('scroll',spy,{passive:true}); spy();
+
+  // skill bars animate when visible
+  var bars=document.querySelectorAll('.bar i');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.style.width=e.target.getAttribute('data-w')+'%';io.unobserve(e.target);}});},{threshold:.4});
+    bars.forEach(function(b){io.observe(b);});
+  } else { bars.forEach(function(b){b.style.width=b.getAttribute('data-w')+'%';}); }
+
+  // project filter
+  var btns=document.querySelectorAll('.filters button'), cards=document.querySelectorAll('#projectGrid .proj');
+  btns.forEach(function(btn){btn.addEventListener('click',function(){
+    btns.forEach(function(b){b.classList.remove('active');}); btn.classList.add('active');
+    var f=btn.getAttribute('data-filter');
+    cards.forEach(function(c){
+      c.style.display=(f==='all'||c.getAttribute('data-cat').indexOf(f)>-1)?'':'none';
+    });
+  });});
+
+  // faq accordion
+  document.querySelectorAll('.faq button').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement, wasOpen=item.classList.contains('open');
+      document.querySelectorAll('.faq').forEach(function(f){f.classList.remove('open');f.querySelector('button').setAttribute('aria-expanded','false');});
+      if(!wasOpen){item.classList.add('open');btn.setAttribute('aria-expanded','true');}
+    });
+  });
+
+  // back to top
+  var top=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){top.classList.toggle('show',window.scrollY>600);},{passive:true});
+  top.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
